@@ -1,6 +1,8 @@
 Myntra Sales & Product Analysis Dashboard
+
 ​Welcome! This Power BI dashboard was built to turn raw e-commerce order and product data into a clean, easy-to-explore visual story. Whether you are checking high-level sales health or digging into which brands and products drive revenue, everything is organized across two interactive pages.
-​📊 What’s Inside the Dashboard?
+​
+📊 What’s Inside the Dashboard?
 ​1. Sales Overview (Page 1)
 ​Designed for a quick pulse check on overall business performance:
 ​Key Performance Indicators (KPIs): Displays Total Orders (180K) and Total Revenue (₹1.19bn) at a glance.
